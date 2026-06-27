@@ -1,0 +1,13 @@
+name: 'super_market_gold'
+version: '1.0.0'
+config-version: 2
+
+profile: 'super_market_pg'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+
+models:
+  super_market_gold:
+    materialized: table

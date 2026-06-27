@@ -1,0 +1,7 @@
+original_row,reason
+TX-010,BAD_STATUS,2026-06-20T19:30:00Z,Estado no permitido
+TX-004,ST-CHI-02,PROD-300,-5000,CLP,VALIDATION_ERROR,Anomalia financiera en amount
+TX-005,ST-PER-02,PROD-100,0,PEN,VALIDATION_ERROR,Anomalia financiera en amount
+TX-006,ST-ARG-01,,4500,ARS,Nulos en campos criticos
+TX-007,,PROD-200,95000,CLP,Nulos en campos criticos
+TX-008,ST-CHI-01,PROD-400,INVALID_AMT,CLP,VALIDATION_ERROR,Anomalia financiera en amount

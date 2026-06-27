@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: fct_sales
+    columns:
+      - name: transaction_id
+        tests:
+          - unique
+          - not_null
+      - name: amount_usd
+        tests:
+          - not_null

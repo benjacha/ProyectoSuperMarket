@@ -1,0 +1,4 @@
+apache-beam==2.53.0
+pyarrow==14.0.1
+dbt-postgres==1.7.0
+psycopg2-binary==2.9.9

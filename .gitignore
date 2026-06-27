@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+
+dbt_project/.user.yml
+dbt_project/dbt_packages/
+dbt_project/logs/
+dbt_project/target/
+
+airflow/logs/
+.env
